@@ -1,0 +1,20 @@
+{
+  "name": "sigil_sdk",
+  "package": "sigil-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة sigil_sdk — مكتبة sigil_sdk للغة APL للغة APL",
+  "description": "مكتبة sigil_sdk للغة APL. كلمات عربية للغة APL تلف حزمة sigil_sdk.",
+  "entry": "sigil_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sigil-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sigil_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sigil_sdk"
+}
